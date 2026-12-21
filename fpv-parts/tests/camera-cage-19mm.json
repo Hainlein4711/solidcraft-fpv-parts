@@ -1,0 +1,5 @@
+{
+  "entry": "camera-cage",
+  "params": { "cam_width": "19", "frame_width": 28.0 },
+  "expect": { "model": { "body_count": 1 }, "reply": { "result": { "cam_width_mm": 19.2 } } }
+}

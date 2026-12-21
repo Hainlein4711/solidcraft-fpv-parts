@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Action-Cam Mount</title>
+  <path d="M12 40 L52 40 L52 52 L12 52 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <path d="M22 14 L42 14 L42 40 L22 40 Z" fill="#b9ddf8" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <circle cx="32" cy="24" r="3" fill="#34465b"/>
+</svg>

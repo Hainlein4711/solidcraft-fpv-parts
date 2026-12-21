@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "fpv-parts",
+  "name": "FPV Parts",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.68.0",
+  "summary": "Parametric FPV drone & action-cam parts for TPU/PETG: 30.5/25.5/20 mm stack adapters, action-cam mounts, antenna/GPS pods, 14/19/20 mm camera cages, and arm bumpers.",
+  "description": "README.md",
+  "category": "hobby",
+  "tags": [
+    "fpv",
+    "drone",
+    "tpu",
+    "actioncam",
+    "quadcopter",
+    "antenna-mount",
+    "gps",
+    "stack-adapter",
+    "freestyle",
+    "hobby"
+  ],
+  "permissions": [],
+  "files": [
+    { "asset": "fpv-parts-0.1.0.zip", "role": "package" },
+    { "path": "images/workshop-card.png", "role": "image" },
+    { "path": "images/stack-adapter-30-to-20.png", "role": "image" },
+    { "path": "images/stack-adapter-25-to-20.png", "role": "image" },
+    { "path": "images/actioncam-mount.png", "role": "image" },
+    { "path": "images/antenna-gps-mount.png", "role": "image" },
+    { "path": "images/camera-cage.png", "role": "image" },
+    { "path": "images/arm-bumper.png", "role": "image" }
+  ]
+}

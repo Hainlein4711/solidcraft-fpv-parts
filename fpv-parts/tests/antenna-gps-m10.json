@@ -1,0 +1,5 @@
+{
+  "entry": "antenna-gps-mount",
+  "params": { "gps_bay": "m10-18mm", "sma_hole": true, "t_antenna_slot": true },
+  "expect": { "model": { "body_count": 1 }, "reply": { "result": { "gps_bay": "m10-18mm" } } }
+}

@@ -1,0 +1,5 @@
+{
+  "entry": "stack-adapter",
+  "params": { "preset": "custom", "outer_pitch": 22.0, "inner_pitch": 20.0 },
+  "expect": { "error": "invalid_input" }
+}

@@ -1,0 +1,5 @@
+{
+  "entry": "actioncam-mount",
+  "params": { "standoff_spacing": 28.0, "tilt_deg": 25.0, "mount_style": "3-prong" },
+  "expect": { "model": { "body_count": 1 }, "reply": { "result": { "tilt_deg": 25.0, "mount_style": "3-prong" } } }
+}

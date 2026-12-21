@@ -1,0 +1,310 @@
+{
+  "id": "fpv-parts",
+  "name": "FPV Parts",
+  "version": "0.1.0",
+  "min_host_version": "0.68.0",
+  "description": "Parametric FPV drone & action-cam parts for TPU and PETG: 30.5/25.5/20 mm FC stack adapters, angled action-cam mounts, standoff antenna/GPS pods, 14/19/20 mm camera cages, and 16x16/19x19 arm bumpers.",
+  "capabilities": [
+    "commands@0.2"
+  ],
+  "updates": {
+    "github": "Hainlein4711/solidcraft-fpv-parts"
+  },
+  "runtime": {
+    "module": "fpv-parts.wasm",
+    "commands": [
+      "inspect.measure",
+      "solid.box",
+      "solid.cylinder",
+      "solid.extrude",
+      "sketch.create",
+      "sketch.line",
+      "sketch.rectangle.rounded",
+      "sketch.rectangle.two_point",
+      "sketch.finish",
+      "view.fit",
+      "plugin.preview"
+    ],
+    "ribbon_groups": [
+      {
+        "label": "FPV Parts",
+        "entries": [
+          "stack-adapter",
+          "actioncam-mount",
+          "antenna-gps-mount",
+          "camera-cage",
+          "arm-bumper"
+        ],
+        "icon": "icons/fpv-parts.svg"
+      }
+    ],
+    "entries": [
+      {
+        "name": "stack-adapter",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "FC / ESC Stack Adapter",
+          "x-solidcraft-field-order": "declared",
+          "x-solidcraft-sections": "collapsible",
+          "x-solidcraft-submit-label": "Create Stack Adapter",
+          "x-solidcraft-icon": "icons/stack-adapter.svg",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "title": "Stack conversion",
+              "default": "30.5-to-20",
+              "x-solidcraft-section": "Mounting patterns",
+              "oneOf": [
+                { "const": "30.5-to-20", "title": "30.5 x 30.5 mm to 20 x 20 mm" },
+                { "const": "30.5-to-25.5", "title": "30.5 x 30.5 mm to 25.5 x 25.5 mm" },
+                { "const": "25.5-to-20", "title": "25.5 x 25.5 mm to 20 x 20 mm" },
+                { "const": "custom", "title": "Custom outer / inner pitch" }
+              ]
+            },
+            "outer_pitch": {
+              "type": "number",
+              "title": "Outer hole spacing",
+              "unit": "mm",
+              "default": 30.5,
+              "minimum": 16.0,
+              "maximum": 45.0,
+              "x-solidcraft-visible-when": { "field": "preset", "eq": "custom" }
+            },
+            "inner_pitch": {
+              "type": "number",
+              "title": "Inner hole spacing",
+              "unit": "mm",
+              "default": 20.0,
+              "minimum": 10.0,
+              "maximum": 36.0,
+              "x-solidcraft-visible-when": { "field": "preset", "eq": "custom" }
+            },
+            "thickness": {
+              "type": "number",
+              "title": "Plate thickness",
+              "unit": "mm",
+              "default": 3.0,
+              "minimum": 2.0,
+              "maximum": 6.0,
+              "x-solidcraft-section": "Plate & hardware"
+            },
+            "hole_diameter": {
+              "type": "string",
+              "title": "Mounting hole size",
+              "default": "3.2",
+              "oneOf": [
+                { "const": "2.2", "title": "M2 (2.2 mm)" },
+                { "const": "3.2", "title": "M3 (3.2 mm)" }
+              ]
+            },
+            "weight_cutout": {
+              "type": "boolean",
+              "title": "Center weight-saving cutout",
+              "default": true
+            }
+          }
+        }
+      },
+      {
+        "name": "actioncam-mount",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Angled Action-Cam Standoff Mount",
+          "x-solidcraft-field-order": "declared",
+          "x-solidcraft-sections": "collapsible",
+          "x-solidcraft-submit-label": "Create Action-Cam Mount",
+          "x-solidcraft-icon": "icons/actioncam-mount.svg",
+          "properties": {
+            "standoff_spacing": {
+              "type": "number",
+              "title": "Standoff spacing",
+              "unit": "mm",
+              "default": 28.0,
+              "minimum": 20.0,
+              "maximum": 36.0,
+              "x-solidcraft-section": "Frame standoffs"
+            },
+            "standoff_diameter": {
+              "type": "number",
+              "title": "Standoff diameter",
+              "unit": "mm",
+              "default": 5.0,
+              "minimum": 4.0,
+              "maximum": 6.0
+            },
+            "tilt_deg": {
+              "type": "number",
+              "title": "Camera tilt angle",
+              "unit": "deg",
+              "default": 25.0,
+              "minimum": 0.0,
+              "maximum": 45.0,
+              "x-solidcraft-section": "Camera interface"
+            },
+            "mount_style": {
+              "type": "string",
+              "title": "Mount style",
+              "default": "3-prong",
+              "oneOf": [
+                { "const": "3-prong", "title": "3-prong action-cam fingers (M5)" },
+                { "const": "flat-cradle", "title": "Flat tilted platform" }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "antenna-gps-mount",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Rear Standoff Antenna & GPS Mount",
+          "x-solidcraft-field-order": "declared",
+          "x-solidcraft-sections": "collapsible",
+          "x-solidcraft-submit-label": "Create Antenna Mount",
+          "x-solidcraft-icon": "icons/antenna-gps.svg",
+          "properties": {
+            "standoff_spacing": {
+              "type": "number",
+              "title": "Standoff spacing",
+              "unit": "mm",
+              "default": 26.0,
+              "minimum": 18.0,
+              "maximum": 36.0,
+              "x-solidcraft-section": "Frame standoffs"
+            },
+            "standoff_diameter": {
+              "type": "number",
+              "title": "Standoff diameter",
+              "unit": "mm",
+              "default": 5.0,
+              "minimum": 4.0,
+              "maximum": 6.0
+            },
+            "sma_hole": {
+              "type": "boolean",
+              "title": "SMA / RP-SMA bulkhead bore (6.5 mm)",
+              "default": true,
+              "x-solidcraft-section": "Antennas & GPS"
+            },
+            "t_antenna_slot": {
+              "type": "boolean",
+              "title": "T-antenna sleeve (4.5 mm)",
+              "default": true
+            },
+            "gps_bay": {
+              "type": "string",
+              "title": "GPS module bay",
+              "default": "m10-18mm",
+              "oneOf": [
+                { "const": "none", "title": "None" },
+                { "const": "m10-18mm", "title": "Compact 18 x 18 mm GPS" },
+                { "const": "m8-25mm", "title": "Standard 25 x 25 mm GPS" }
+              ]
+            },
+            "tilt_deg": {
+              "type": "number",
+              "title": "Upward GPS tilt",
+              "unit": "deg",
+              "default": 20.0,
+              "minimum": 0.0,
+              "maximum": 45.0,
+              "x-solidcraft-visible-when": { "not": { "field": "gps_bay", "eq": "none" } }
+            }
+          }
+        }
+      },
+      {
+        "name": "camera-cage",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "FPV Camera Mount Cage",
+          "x-solidcraft-field-order": "declared",
+          "x-solidcraft-sections": "collapsible",
+          "x-solidcraft-submit-label": "Create Camera Cage",
+          "x-solidcraft-icon": "icons/camera-cage.svg",
+          "properties": {
+            "cam_width": {
+              "type": "string",
+              "title": "Camera size standard",
+              "default": "19",
+              "x-solidcraft-section": "Camera & frame",
+              "oneOf": [
+                { "const": "14", "title": "14 mm Nano camera" },
+                { "const": "19", "title": "19 mm Micro camera" },
+                { "const": "20", "title": "20 mm Digital HD camera" }
+              ]
+            },
+            "frame_width": {
+              "type": "number",
+              "title": "Frame plate inner width",
+              "unit": "mm",
+              "default": 28.0,
+              "minimum": 22.0,
+              "maximum": 34.0
+            },
+            "wall_thickness": {
+              "type": "number",
+              "title": "Side wall thickness",
+              "unit": "mm",
+              "default": 2.4,
+              "minimum": 2.0,
+              "maximum": 4.0
+            }
+          }
+        }
+      },
+      {
+        "name": "arm-bumper",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "title": "Motor Arm Bumper / Skid",
+          "x-solidcraft-field-order": "declared",
+          "x-solidcraft-sections": "collapsible",
+          "x-solidcraft-submit-label": "Create Arm Bumper",
+          "x-solidcraft-icon": "icons/arm-bumper.svg",
+          "properties": {
+            "arm_width": {
+              "type": "number",
+              "title": "Carbon arm width",
+              "unit": "mm",
+              "default": 12.0,
+              "minimum": 8.0,
+              "maximum": 20.0,
+              "x-solidcraft-section": "Arm & motor"
+            },
+            "arm_thickness": {
+              "type": "number",
+              "title": "Carbon arm thickness",
+              "unit": "mm",
+              "default": 5.0,
+              "minimum": 3.0,
+              "maximum": 7.0
+            },
+            "motor_pattern": {
+              "type": "string",
+              "title": "Motor bolt pattern",
+              "default": "16x16",
+              "oneOf": [
+                { "const": "16x16", "title": "16 x 16 mm (M3)" },
+                { "const": "19x19", "title": "19 x 19 mm (M3)" }
+              ]
+            },
+            "bumper_length": {
+              "type": "number",
+              "title": "Front bumper extension",
+              "unit": "mm",
+              "default": 10.0,
+              "minimum": 6.0,
+              "maximum": 18.0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

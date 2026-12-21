@@ -1,0 +1,5 @@
+{
+  "entry": "stack-adapter",
+  "params": { "preset": "30.5-to-20", "weight_cutout": true },
+  "expect": { "model": { "body_count": 1 }, "reply": { "result": { "outer_pitch_mm": 30.5, "inner_pitch_mm": 20.0 } } }
+}

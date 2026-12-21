@@ -1,0 +1,5 @@
+{
+  "entry": "arm-bumper",
+  "params": { "arm_width": 12.0, "motor_pattern": "16x16" },
+  "expect": { "model": { "body_count": 1 }, "reply": { "result": { "motor_pattern": "16x16" } } }
+}

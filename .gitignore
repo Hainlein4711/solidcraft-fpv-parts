@@ -1,0 +1,6 @@
+crate/target/
+fpv-parts/fpv-parts.wasm
+fpv-parts.zip
+fpv-parts-*.zip
+SHA256SUMS.txt
+out/

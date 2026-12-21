@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Arm Bumper</title>
+  <path d="M14 20 Q14 10 32 10 Q50 10 50 20 L50 52 L14 52 Z" fill="#328bd3" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round"/>
+  <circle cx="32" cy="34" r="6" fill="#e2e8ef" stroke="#34465b" stroke-width="2"/>
+</svg>

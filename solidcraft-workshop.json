@@ -6,7 +6,7 @@
   "version": "0.1.0",
   "licence": "Apache-2.0",
   "min_app_version": "0.68.0",
-  "summary": "Parametric FPV drone & action-cam parts for TPU/PETG: 30.5/25.5/20 mm stack adapters, action-cam mounts, antenna/GPS pods, 14/19/20 mm camera cages, and arm bumpers.",
+  "summary": "FPV drone and action-cam parts for TPU/PETG: stack adapters, action-cam mounts, antenna and GPS pods, camera cages and arm bumpers.",
   "description": "README.md",
   "category": "hobby",
   "tags": [

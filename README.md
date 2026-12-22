@@ -28,6 +28,10 @@ All five tools are in the **FPV Parts** drop-down.
 | `camera-cage` | **FPV Camera Mount Cage** | 14 mm Nano, 19 mm Micro, or 20 mm Digital HD camera bracket sized to your frame inner width with M2 pivot holes. |
 | `arm-bumper` | **Motor Arm Bumper / Skid** | Protective arm tip bumper with carbon arm pocket and 16×16 or 19×19 mm M3 motor hole pattern. |
 
+## In SolidCraft
+
+![FPV Parts in SolidCraft](images/in-app.png)
+
 ## Previews
 
 | 30.5 to 20 mm Stack Adapter | 25.5 to 20 mm Stack Adapter | Angled Action-Cam Mount |

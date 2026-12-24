@@ -24,7 +24,7 @@ All five tools are in the **FPV Parts** drop-down.
 |---|---|---|
 | `stack-adapter` | **FC / ESC Stack Adapter** | Converts between `30.5×30.5`, `25.5×25.5`, `20×20 mm`, or custom FC/ESC hole patterns with M2/M3 bores and weight cutout. |
 | `actioncam-mount` | **Angled Action-Cam Standoff Mount** | Standoff-clamping TPU mount with `0°–45°` tilt and 3-prong M5 action-cam fingers or flat cradle. |
-| `antenna-gps-mount` | **Rear Standoff Antenna & GPS Mount** | Rear standoff pod with SMA bulkhead bore, T-antenna sleeve, and optional 18×18 or 25×25 mm GPS bay. |
+| `antenna-gps-mount` | **Rear Standoff Antenna & GPS Mount** | Rear standoff pod with SMA bulkhead bore, T-antenna sleeve, and optional 18×18 or 25×25 mm GPS bay tilted by the angle you set. Both antenna bores open into a chamber below for the nut and the cables. |
 | `camera-cage` | **FPV Camera Mount Cage** | 14 mm Nano, 19 mm Micro, or 20 mm Digital HD camera bracket sized to your frame inner width with M2 pivot holes. |
 | `arm-bumper` | **Motor Arm Bumper / Skid** | Protective arm tip bumper with carbon arm pocket and 16×16 or 19×19 mm M3 motor hole pattern. |
 

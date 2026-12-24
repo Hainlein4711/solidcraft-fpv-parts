@@ -6,6 +6,8 @@ mod arm_bumper;
 mod camera_cage;
 #[allow(dead_code)]
 mod common;
+#[cfg(test)]
+mod probe;
 mod stack_adapter;
 
 #[cfg(target_arch = "wasm32")]

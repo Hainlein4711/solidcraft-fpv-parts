@@ -3,7 +3,7 @@
   "id": "fpv-parts",
   "name": "FPV Parts",
   "kind": "plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "licence": "Apache-2.0",
   "min_app_version": "0.68.0",
   "summary": "FPV drone and action-cam parts for TPU/PETG: stack adapters, action-cam mounts, antenna and GPS pods, camera cages and arm bumpers.",
@@ -23,7 +23,7 @@
   ],
   "permissions": [],
   "files": [
-    { "asset": "fpv-parts-0.1.0.zip", "role": "package" },
+    { "asset": "fpv-parts-0.1.1.zip", "role": "package" },
     { "path": "images/workshop-card.png", "role": "image" },
     { "path": "images/stack-adapter-30-to-20.png", "role": "image" },
     { "path": "images/stack-adapter-25-to-20.png", "role": "image" },

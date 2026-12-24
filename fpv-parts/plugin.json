@@ -1,7 +1,7 @@
 {
   "id": "fpv-parts",
   "name": "FPV Parts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "min_host_version": "0.68.0",
   "description": "Parametric FPV drone & action-cam parts for TPU and PETG: 30.5/25.5/20 mm FC stack adapters, angled action-cam mounts, standoff antenna/GPS pods, 14/19/20 mm camera cages, and 16x16/19x19 arm bumpers.",
   "capabilities": [

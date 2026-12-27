@@ -1,7 +1,7 @@
 {
   "id": "fpv-parts",
   "name": "FPV Parts",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "min_host_version": "0.68.0",
   "description": "Parametric FPV drone & action-cam parts for TPU and PETG: 30.5/25.5/20 mm FC stack adapters, angled action-cam mounts, standoff antenna/GPS pods, 14/19/20 mm camera cages, and 16x16/19x19 arm bumpers.",
   "capabilities": [
@@ -58,6 +58,7 @@
             "preset": {
               "type": "string",
               "title": "Stack conversion",
+              "description": "Hole patterns of the frame and of the board. Choose Custom to enter your own distances.",
               "default": "30.5-to-20",
               "x-solidcraft-section": "Mounting patterns",
               "oneOf": [
@@ -70,6 +71,7 @@
             "outer_pitch": {
               "type": "number",
               "title": "Outer hole spacing",
+              "description": "Distance between the outer holes, from middle to middle. At least 4 mm more than the inner distance.",
               "unit": "mm",
               "default": 30.5,
               "minimum": 16.0,
@@ -79,6 +81,7 @@
             "inner_pitch": {
               "type": "number",
               "title": "Inner hole spacing",
+              "description": "Distance between the inner holes, from middle to middle.",
               "unit": "mm",
               "default": 20.0,
               "minimum": 10.0,
@@ -88,6 +91,7 @@
             "thickness": {
               "type": "number",
               "title": "Plate thickness",
+              "description": "Thickness of the plate.",
               "unit": "mm",
               "default": 3.0,
               "minimum": 2.0,
@@ -97,6 +101,7 @@
             "hole_diameter": {
               "type": "string",
               "title": "Mounting hole size",
+              "description": "Size of the screws. The holes are slightly larger so that the screws go through.",
               "default": "3.2",
               "oneOf": [
                 { "const": "2.2", "title": "M2 (2.2 mm)" },
@@ -106,6 +111,7 @@
             "weight_cutout": {
               "type": "boolean",
               "title": "Center weight-saving cutout",
+              "description": "Removes the middle of the plate to save weight.",
               "default": true
             }
           }
@@ -125,6 +131,7 @@
             "standoff_spacing": {
               "type": "number",
               "title": "Standoff spacing",
+              "description": "Distance between the two standoffs of the frame, from middle to middle.",
               "unit": "mm",
               "default": 28.0,
               "minimum": 20.0,
@@ -134,6 +141,7 @@
             "standoff_diameter": {
               "type": "number",
               "title": "Standoff diameter",
+              "description": "Diameter of the standoffs. Measure them.",
               "unit": "mm",
               "default": 5.0,
               "minimum": 4.0,
@@ -142,6 +150,7 @@
             "tilt_deg": {
               "type": "number",
               "title": "Camera tilt angle",
+              "description": "How far the camera is tilted up. Faster flying needs a larger angle.",
               "unit": "deg",
               "default": 25.0,
               "minimum": 0.0,
@@ -151,6 +160,7 @@
             "mount_style": {
               "type": "string",
               "title": "Mount style",
+              "description": "Three fingers with an M5 hole for an action camera, or a flat sloped platform.",
               "default": "3-prong",
               "oneOf": [
                 { "const": "3-prong", "title": "3-prong action-cam fingers (M5)" },
@@ -174,6 +184,7 @@
             "standoff_spacing": {
               "type": "number",
               "title": "Standoff spacing",
+              "description": "Distance between the two standoffs of the frame, from middle to middle.",
               "unit": "mm",
               "default": 26.0,
               "minimum": 18.0,
@@ -183,6 +194,7 @@
             "standoff_diameter": {
               "type": "number",
               "title": "Standoff diameter",
+              "description": "Diameter of the standoffs. Measure them.",
               "unit": "mm",
               "default": 5.0,
               "minimum": 4.0,
@@ -191,17 +203,20 @@
             "sma_hole": {
               "type": "boolean",
               "title": "SMA / RP-SMA bulkhead bore (6.5 mm)",
+              "description": "Adds a hole for the screwed antenna connector of the video transmitter.",
               "default": true,
               "x-solidcraft-section": "Antennas & GPS"
             },
             "t_antenna_slot": {
               "type": "boolean",
               "title": "T-antenna sleeve (4.5 mm)",
+              "description": "Adds a hole that holds the tube of a T-shaped receiver antenna.",
               "default": true
             },
             "gps_bay": {
               "type": "string",
               "title": "GPS module bay",
+              "description": "Adds a tray for the GPS module. Choose the size of your module.",
               "default": "m10-18mm",
               "oneOf": [
                 { "const": "none", "title": "None" },
@@ -212,6 +227,7 @@
             "tilt_deg": {
               "type": "number",
               "title": "Upward GPS tilt",
+              "description": "How far the GPS tray is tilted. Match the angle at which you usually fly, so that the module faces the sky.",
               "unit": "deg",
               "default": 20.0,
               "minimum": 0.0,
@@ -235,6 +251,7 @@
             "cam_width": {
               "type": "string",
               "title": "Camera size standard",
+              "description": "Width of your camera between its side screws.",
               "default": "19",
               "x-solidcraft-section": "Camera & frame",
               "oneOf": [
@@ -246,6 +263,7 @@
             "frame_width": {
               "type": "number",
               "title": "Frame plate inner width",
+              "description": "Overall width of the cage between the frame plates. The side walls fill the space beside the camera.",
               "unit": "mm",
               "default": 28.0,
               "minimum": 22.0,
@@ -254,6 +272,7 @@
             "wall_thickness": {
               "type": "number",
               "title": "Side wall thickness",
+              "description": "Least thickness of the side walls. The actual walls fill the space between camera and frame width.",
               "unit": "mm",
               "default": 2.4,
               "minimum": 2.0,
@@ -276,6 +295,7 @@
             "arm_width": {
               "type": "number",
               "title": "Carbon arm width",
+              "description": "Measured width of the arm. The arm slides into the pocket.",
               "unit": "mm",
               "default": 12.0,
               "minimum": 8.0,
@@ -285,6 +305,7 @@
             "arm_thickness": {
               "type": "number",
               "title": "Carbon arm thickness",
+              "description": "Measured thickness of the arm.",
               "unit": "mm",
               "default": 5.0,
               "minimum": 3.0,
@@ -293,6 +314,7 @@
             "motor_pattern": {
               "type": "string",
               "title": "Motor bolt pattern",
+              "description": "Distance of the motor screws. It also sets the size of the round part under the motor.",
               "default": "16x16",
               "oneOf": [
                 { "const": "16x16", "title": "16 x 16 mm (M3)" },
@@ -302,6 +324,7 @@
             "bumper_length": {
               "type": "number",
               "title": "Front bumper extension",
+              "description": "How far the bumper reaches past the motor. A longer one absorbs more in a crash.",
               "unit": "mm",
               "default": 10.0,
               "minimum": 6.0,
